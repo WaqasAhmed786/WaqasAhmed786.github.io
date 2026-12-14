@@ -33,6 +33,13 @@ footer{background:var(--navy);color:#cfd8ce;padding:40px 0;text-align:center}foo
 .top-wa{background:#25d366;color:#fff;font-weight:700;text-decoration:none;padding:9px 16px;border-radius:999px;font-size:.92rem;white-space:nowrap}
 @media(max-width:760px){.topnav{display:none}.top-wa{margin-left:auto}}
 html,body{overflow-x:clip;max-width:100%}img{max-width:100%}
+
+.card{transition:transform .35s cubic-bezier(.22,1,.36,1),box-shadow .35s ease}
+.card:hover{transform:translateY(-5px);box-shadow:0 16px 32px rgba(16,36,58,.14)}
+.btn,.top-wa{transition:transform .25s ease,box-shadow .25s ease}
+.btn:hover,.top-wa:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(16,36,58,.22)}
+.wa-float{transition:transform .25s ease}.wa-float:hover{transform:scale(1.1)}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style></head><body>
 <div class="topbar"><div class="topbar-in">
 <a class="logo" href="index.html"><span class="logo-mark">WA</span>Waqas Ahmed</a>
