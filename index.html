@@ -47,6 +47,16 @@ footer a{color:var(--gold);text-decoration:none;font-weight:700}
 .proj-links a{border:1px solid var(--line);border-radius:999px;padding:8px 16px;text-decoration:none;color:var(--navy2);font-weight:600;background:#fff}
 .proj-links a:hover{border-color:var(--emerald);color:var(--emerald)}
 @media(max-width:640px){header{padding:52px 0 44px}section{padding:42px 0}}
+
+.topbar{position:sticky;top:0;z-index:60;background:rgba(16,23,46,.97);backdrop-filter:blur(6px)}
+.topbar-in{max-width:1080px;margin:0 auto;padding:12px 20px;display:flex;align-items:center;gap:26px}
+.logo{display:flex;align-items:center;gap:10px;color:#fff;font-weight:800;text-decoration:none;font-size:1.05rem}
+.logo-mark{background:var(--emerald);color:#fff;width:36px;height:36px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:.9rem}
+.topnav{display:flex;gap:22px;margin-left:auto}
+.topnav a{color:#dbe7df;text-decoration:none;font-weight:600;font-size:.95rem}
+.topnav a:hover{color:var(--gold)}
+.top-wa{background:#25d366;color:#fff;font-weight:700;text-decoration:none;padding:9px 16px;border-radius:999px;font-size:.92rem;white-space:nowrap}
+@media(max-width:760px){.topnav{display:none}.top-wa{margin-left:auto}}
 </style>
 <link rel="canonical" href="https://waqasahmed786.github.io/">
 <meta property="og:type" content="website">
@@ -60,6 +70,11 @@ footer a{color:var(--gold);text-decoration:none;font-weight:700}
 </script>
 </head>
 <body>
+<div class="topbar"><div class="topbar-in">
+<a class="logo" href="index.html"><span class="logo-mark">WA</span>Waqas Ahmed</a>
+<nav class="topnav"><a href="index.html#work">Work</a><a href="index.html#niches">Niches</a><a href="index.html#recent">Recent Projects</a><a href="index.html#skills">Services</a><a href="index.html#contact">Contact</a></nav>
+<a class="top-wa" href="https://wa.me/923116225108">💬 WhatsApp</a></div></div>
+
 <header>
   <div class="wrap">
     <p class="eyebrow">WordPress Website Developer</p>
@@ -70,7 +85,7 @@ footer a{color:var(--gold);text-decoration:none;font-weight:700}
       <a class="btn btn-wa" href="https://wa.me/923116225108">💬 WhatsApp me</a>
       <a class="btn btn-ghost" href="https://www.linkedin.com/in/waqasahmed189/">LinkedIn</a>
     </div>
-    <p class="meta">📍 Dera Ghazi Khan, Pakistan — Remote (Worldwide) · Available full-time remote, contract or project-based · Immediate start</p>
+    <p class="meta">📍 Dera Ghazi Khan, Pakistan — Remote (Worldwide) &amp; Onsite · Available full-time remote, onsite, contract or project-based · Immediate start</p>
   </div>
 </header>
 
@@ -92,8 +107,6 @@ footer a{color:var(--gold);text-decoration:none;font-weight:700}
     <div class="grid">
       <article class="card"><span class="tag">Ireland · Job Portal</span><h3>Nurse Jobs Ireland</h3><p>Full WooCommerce job-portal redevelopment: paid job packages, employer &amp; nurse dashboards, guest apply flow, Stripe payments, a custom in-house chatbot plugin and a request-tracker plugin — fully manageable by the client without code.</p><p style="margin-top:12px"><a href="https://nursejobsireland.com/">nursejobsireland.com →</a></p></article>
       <article class="card"><span class="tag">New Zealand · Audit + Automation</span><h3>PM Training School</h3><p>Complete technical audit of 239 pages, Divi builder repairs across 17+ pages, form/payment fixes on 62 forms, Core Web Vitals improvement, and a 30-day, 11-email Brevo nurture automation with WhatsApp lead follow-up.</p><p style="margin-top:12px"><a href="https://pmtrainingschool.com/">pmtrainingschool.com →</a></p></article>
-      <article class="card"><span class="tag">E-commerce</span><h3>Fami Online Store</h3><p>WooCommerce online store — products, checkout and store management.</p><p style="margin-top:12px"><a href="https://famionlinestore.com/">famionlinestore.com →</a></p></article>
-      <article class="card"><span class="tag">IT Services</span><h3>MegaSoft IT Sol</h3><p>IT services website — responsive build and ongoing maintenance.</p><p style="margin-top:12px"><a href="https://megasoftitsol.com/">megasoftitsol.com →</a></p></article>
     </div>
   </div>
 </section>
@@ -105,11 +118,11 @@ footer a{color:var(--gold);text-decoration:none;font-weight:700}
     <h2>Niches I build for</h2>
     <p class="lead">WordPress websites built as enquiry, booking and sales systems for your industry — with SEO structure built in from day one.</p>
     <div class="skills">
-      <div class="skill"><h3><a href="medical-website-developer.html" style="color:inherit;text-decoration:none">Medical &amp; Healthcare →</a></h3><p>Homecare, health academies and therapy practices. <a href="https://ummhomecare.com/">Uniquely Made Minds Homecare</a> · <a href="https://healthonacademy.co.uk/">Healthon Academy</a> · <a href="http://terranovaarttherapy.ie/">Terra Nova Art Therapy</a></p></div>
+      <div class="skill"><h3><a href="medical-website-developer.html" style="color:inherit;text-decoration:none">Medical &amp; Healthcare →</a></h3><p>Homecare, clinics, health academies and therapy practices. · · <a href="http://terranovaarttherapy.ie/">Terra Nova Art Therapy</a></p></div>
       <div class="skill"><h3><a href="job-portal-website-developer.html" style="color:inherit;text-decoration:none">Job Portals &amp; Recruitment →</a></h3><p>Paid job packages, employer dashboards and application flows. <a href="https://nursejobsireland.com/">Nurse Jobs Ireland</a></p></div>
-      <div class="skill"><h3><a href="education-website-developer.html" style="color:inherit;text-decoration:none">Education &amp; Training →</a></h3><p>Course sites, study-plan funnels and email nurture. <a href="https://pmtrainingschool.com/">PM Training School</a> · <a href="https://studentsofsuccess.ai/">Students of Success</a></p></div>
-      <div class="skill"><h3><a href="cleaning-local-services-website-developer.html" style="color:inherit;text-decoration:none">Cleaning, Home &amp; Local Services →</a></h3><p>Enquiry-driven websites for local service businesses. <a href="https://septicottawa.ca/">Septic Ottawa</a> · <a href="http://weldingottawa.ca/">Welding Ottawa</a> · <a href="https://cechomesales.com/">C.E.C. Home Sales</a></p></div>
-      <div class="skill"><h3><a href="ecommerce-website-developer.html" style="color:inherit;text-decoration:none">E-commerce →</a></h3><p>WooCommerce stores with checkout and payments set up end to end. <a href="https://www.fastballoons.com/">Fast Balloons</a> · <a href="https://www.napkinstoday.com/">Napkins Today</a> · <a href="https://itnation.org/">IT Nation</a></p></div>
+      <div class="skill"><h3><a href="education-website-developer.html" style="color:inherit;text-decoration:none">Education &amp; Training →</a></h3><p>Course sites, study-plan funnels and email nurture. <a href="https://pmtrainingschool.com/">PM Training School</a> ·</p></div>
+      <div class="skill"><h3><a href="cleaning-local-services-website-developer.html" style="color:inherit;text-decoration:none">Cleaning, Home &amp; Local Services →</a></h3><p>Enquiry-driven websites for local service businesses. <a href="https://septicottawa.ca/">Septic Ottawa</a> · <a href="http://weldingottawa.ca/">Welding Ottawa</a> ·</p></div>
+      <div class="skill"><h3><a href="ecommerce-website-developer.html" style="color:inherit;text-decoration:none">E-commerce →</a></h3><p>WooCommerce stores with checkout and payments set up end to end. <a href="https://www.fastballoons.com/">Fast Balloons</a> · <a href="https://www.napkinstoday.com/">Napkins Today</a> ·</p></div>
       <div class="skill"><h3><a href="agency-professional-services-website-developer.html" style="color:inherit;text-decoration:none">Agencies &amp; Professional Services →</a></h3><p>Lead-generation websites with SEO built in. <a href="https://seokitchener.ca/">SEO Kitchener</a> · <a href="https://smartaid.ai/">SmartAid</a> · <a href="https://tdmchattingservice.com/">TDM Chatting Service</a></p></div>
     </div>
   </div>
@@ -120,10 +133,7 @@ footer a{color:var(--gold);text-decoration:none;font-weight:700}
     <h2>Recent projects</h2>
     <p class="lead">Latest client websites — WordPress builds, WooCommerce stores and more.</p>
     <div class="proj-group"><h3>WordPress</h3><div class="proj-links">
-      <a href="https://healthonacademy.co.uk/">Healthon Academy</a>
       <a href="https://smartaid.ai/">SmartAid</a>
-      <a href="https://ummhomecare.com/">Uniquely Made Minds Homecare</a>
-      <a href="https://studentsofsuccess.ai/">Students of Success</a>
       <a href="http://terranovaarttherapy.ie/">Terra Nova Art Therapy</a>
       <a href="https://tdmchattingservice.com/">TDM Chatting Service</a>
       <a href="https://seokitchener.ca/">SEO Kitchener</a>
@@ -133,13 +143,9 @@ footer a{color:var(--gold);text-decoration:none;font-weight:700}
     <div class="proj-group"><h3>WooCommerce</h3><div class="proj-links">
       <a href="https://www.fastballoons.com/">Fast Balloons</a>
       <a href="https://www.napkinstoday.com/">Napkins Today</a>
-      <a href="https://itnation.org/">IT Nation</a>
     </div></div>
     <div class="proj-group"><h3>Divi</h3><div class="proj-links">
       <a href="https://www.pmtrainingschool.com/">PM Training School</a>
-    </div></div>
-    <div class="proj-group"><h3>Hostinger Builder</h3><div class="proj-links">
-      <a href="https://cechomesales.com/">C.E.C. Home Sales</a>
     </div></div>
   </div>
 </section>
@@ -168,11 +174,11 @@ footer a{color:var(--gold);text-decoration:none;font-weight:700}
   </div>
 </section>
 
-<footer>
+<footer id="contact">
   <div class="wrap">
     <p><strong style="color:#fff">Let's build something that works.</strong></p>
     <p style="margin-top:10px"><a href="mailto:waqasahmed.390430@gmail.com">waqasahmed.390430@gmail.com</a> · <a href="https://www.linkedin.com/in/waqasahmed189/">LinkedIn</a> · <a href="https://wa.me/923116225108">WhatsApp +92 311 6225108</a></p>
-    <p style="margin-top:14px;font-size:.85rem">© Waqas Ahmed — WordPress Website Developer, Remote Worldwide</p>
+    <p style="margin-top:14px;font-size:.85rem">© Waqas Ahmed — WordPress Website Developer — Remote &amp; Onsite</p>
   </div>
 </footer>
 <a class="wa-float" href="https://wa.me/923116225108">💬 WhatsApp</a>
