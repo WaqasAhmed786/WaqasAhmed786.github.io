@@ -57,6 +57,14 @@ footer a{color:var(--gold);text-decoration:none;font-weight:700}
 .topnav a:hover{color:var(--gold)}
 .top-wa{background:#25d366;color:#fff;font-weight:700;text-decoration:none;padding:9px 16px;border-radius:999px;font-size:.92rem;white-space:nowrap}
 @media(max-width:760px){.topnav{display:none}.top-wa{margin-left:auto}}
+
+.price-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+.price-card{border:1px solid var(--line);border-radius:18px;padding:28px;background:#fff;display:flex;flex-direction:column}
+.price-card.featured{border:2px solid var(--emerald);box-shadow:0 16px 38px rgba(11,96,68,.16)}
+.price-tag{font-size:2.1rem;font-weight:800;color:var(--navy2)}
+.price-tag small{font-size:.9rem;color:var(--muted);font-weight:600}
+.price-card ul{margin:16px 0 22px 18px;color:var(--muted);flex:1}
+.pop{display:inline-block;background:var(--emerald);color:#fff;font-weight:700;font-size:.72rem;padding:4px 10px;border-radius:999px;margin-bottom:12px;letter-spacing:.06em}
 </style>
 <link rel="canonical" href="https://waqasahmed786.github.io/">
 <meta property="og:type" content="website">
@@ -72,7 +80,7 @@ footer a{color:var(--gold);text-decoration:none;font-weight:700}
 <body>
 <div class="topbar"><div class="topbar-in">
 <a class="logo" href="index.html"><span class="logo-mark">WA</span>Waqas Ahmed</a>
-<nav class="topnav"><a href="index.html#work">Work</a><a href="index.html#niches">Niches</a><a href="index.html#recent">Recent Projects</a><a href="index.html#skills">Services</a><a href="index.html#contact">Contact</a></nav>
+<nav class="topnav"><a href="index.html#work">Work</a><a href="index.html#niches">Niches</a><a href="index.html#recent">Recent Projects</a><a href="index.html#skills">Services</a><a href="index.html#packages">Packages</a><a href="index.html#contact">Contact</a></nav>
 <a class="top-wa" href="https://wa.me/923116225108">💬 WhatsApp</a></div></div>
 
 <header>
@@ -166,7 +174,26 @@ footer a{color:var(--gold);text-decoration:none;font-weight:700}
   </div>
 </section>
 
-<section>
+
+<section id="packages">
+  <div class="wrap">
+    <h2>Website packages</h2>
+    <p class="lead">Clear starting prices — final quote depends on your exact requirements. Domain, hosting, logo and content writing are not included unless agreed.</p>
+    <div class="price-grid">
+      <div class="price-card"><h3>Starter Website</h3><p class="price-tag">$150 <small>starting from</small></p>
+        <ul><li>5–8 pages WordPress website</li><li>Mobile-friendly, modern design</li><li>Contact form + WhatsApp button</li><li>Basic on-page SEO setup</li><li>Social media links</li><li>2 revisions · Delivery in 5–7 days</li></ul>
+        <a class="btn btn-wa" href="https://wa.me/923116225108?text=Hi%20Waqas%2C%20I%27m%20interested%20in%20your%20Starter%20Website%20%28%24150%29%20package.%20Please%20share%20details.">💬 Start on WhatsApp</a></div>
+      <div class="price-card featured"><span class="pop">MOST POPULAR</span><h3>Business Website</h3><p class="price-tag">$399 <small>starting from</small></p>
+        <ul><li>Up to 10 pages, custom design</li><li>Enquiry / booking forms</li><li>WhatsApp + GoHighLevel lead follow-up</li><li>Local SEO structure for your city &amp; niche</li><li>Speed optimization (Core Web Vitals)</li><li>3 revisions · Delivery in 7–10 days</li></ul>
+        <a class="btn btn-wa" href="https://wa.me/923116225108?text=Hi%20Waqas%2C%20I%27m%20interested%20in%20your%20Business%20Website%20%28%24399%29%20package.%20Please%20share%20details.">💬 Start on WhatsApp</a></div>
+      <div class="price-card"><h3>E-commerce / Job Portal</h3><p class="price-tag">$699 <small>starting from</small></p>
+        <ul><li>WooCommerce store or job portal</li><li>Payments: Stripe, PayPal, Revolut</li><li>Dashboards, packages &amp; applications</li><li>Email automation (Brevo / GHL)</li><li>Full checkout &amp; flow testing</li><li>Custom quote after free consultation</li></ul>
+        <a class="btn btn-wa" href="https://wa.me/923116225108?text=Hi%20Waqas%2C%20I%27m%20interested%20in%20your%20E-commerce%20/%20Job%20Portal%20package.%20Please%20share%20details.">💬 Get a quote</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="alt">
   <div class="wrap">
     <h2>Background</h2>
     <p class="lead"><strong>Bachelor of Information Technology</strong> — Ghazi University, Dera Ghazi Khan (2019–2023). WordPress developer since 2020, SEO specialist since 2023. English (professional), Urdu (native).</p>
