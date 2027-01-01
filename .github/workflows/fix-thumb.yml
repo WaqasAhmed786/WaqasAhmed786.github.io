@@ -1,0 +1,47 @@
+name: fix-thumb
+on:
+  push:
+    paths: ['.github/workflows/fix-thumb.yml']
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install pillow -q
+      - run: |
+          python3 - <<'PY'
+          from PIL import Image, ImageDraw, ImageFont
+          img=Image.new('RGB',(1200,627),(10,34,57))
+          d=ImageDraw.Draw(img)
+          B='/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf'
+          R='/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf'
+          def f(p,s): return ImageFont.truetype(p,s)
+          for x,y,r,c in [(1080,60,210,(13,84,84)),(1130,540,170,(16,185,129)),(60,580,120,(13,84,84))]:
+              d.ellipse([x-r,y-r,x+r,y+r],fill=c)
+          d.rounded_rectangle([70,58,190,178],radius=24,fill=(16,185,129))
+          d.text((92,86),'WA',font=f(B,54),fill=(255,255,255))
+          d.text((215,82),'Waqas Ahmed',font=f(B,34),fill=(255,255,255))
+          d.text((215,126),'WordPress Website Developer',font=f(R,24),fill=(45,212,191))
+          d.rounded_rectangle([70,212,392,262],radius=25,fill=(16,185,129))
+          d.text((96,224),'MIGRATION SERVICE',font=f(B,22),fill=(255,255,255))
+          d.text((70,292),'Website Migration',font=f(B,60),fill=(255,255,255))
+          d.text((70,366),'to WordPress',font=f(B,60),fill=(45,212,191))
+          d.text((70,452),'Move without losing traffic or sales',font=f(R,27),fill=(203,213,225))
+          d.text((70,548),'waqasahmed786.github.io',font=f(B,26),fill=(148,163,184))
+          d.rounded_rectangle([790,300,1130,520],radius=22,fill=(255,255,255))
+          for i,t in enumerate(['301 redirects','SEO checks','Products moved','Zero-downtime launch']):
+              y=330+i*46
+              d.ellipse([818,y,846,y+28],fill=(16,185,129))
+              d.text((825,y+2),'\u2713',font=f(B,18),fill=(255,255,255))
+              d.text((858,y+2),t,font=f(B,20),fill=(10,34,57))
+          img.save('thumb-website-migration-to-wordpress-service.png')
+          PY
+      - run: |
+          rm .github/workflows/fix-thumb.yml
+          git config user.name "WaqasAhmed786"
+          git config user.email "actions@github.com"
+          git add -A
+          git commit -m "Fix migration thumbnail text fit"
+          git push
